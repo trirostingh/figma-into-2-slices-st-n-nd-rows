@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Quote - Positivus</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">
+        <img src="ss31 positivus logo.png" alt="Positivus Logo">
+        <span>Positivus</span>
+      </div>
+      <button class="hamburger" id="hamburger">☰</button>
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="usecases">Use Cases</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+        <a href="quote.html" class="btn-outline">Request a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Quote Form -->
+  <section class="container" style="padding:3rem 0;">
+    <h1>Request a Quote</h1>
+    <p>Please tell us more about your project and needs.</p>
+
+    <form class="form-box">
+      <label>Company Name</label>
+      <input type="text" placeholder="Your company" required>
+
+      <label>Email</label>
+      <input type="email" placeholder="Your email" required>
+
+      <label>Service Needed</label>
+      <select required>
+        <option value="">-- Select Service --</option>
+        <option value="seo">SEO</option>
+        <option value="ppc">PPC Advertising</option>
+        <option value="social">Social Media Marketing</option>
+        <option value="content">Content Creation</option>
+      </select>
+
+      <label>Message</label>
+      <textarea placeholder="Tell us more..." rows="5"></textarea>
+
+      <button type="submit" class="btn-dark">Submit</button>
+    </form>
+
+    <p style="margin-top:2rem;">
+      <a href="index.html" class="btn-outline">← Back to Home</a>
+    </p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

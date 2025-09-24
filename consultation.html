@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Consultation - Positivus</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">
+        <img src="ss31 positivus logo.png" alt="Positivus Logo">
+        <span>Positivus</span>
+      </div>
+      <button class="hamburger" id="hamburger">☰</button>
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Use Cases</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+        <a href="quote.html" class="btn-outline">Request a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Consultation Form -->
+  <section class="container" style="padding:3rem 0;">
+    <h1>Book a Consultation</h1>
+    <p>Please fill out the form below to schedule a consultation with us.</p>
+
+    <form class="form-box">
+      <label>Name</label>
+      <input type="text" placeholder="Your name" required>
+
+      <label>Email</label>
+      <input type="email" placeholder="Your email" required>
+
+      <label>Preferred Date</label>
+      <input type="date" required>
+
+      <label>Preferred Time</label>
+      <input type="time" required>
+
+      <button type="submit" class="btn-dark">Submit</button>
+    </form>
+
+    <p style="margin-top:2rem;">
+      <a href="index.html" class="btn-outline">← Back to Home</a>
+    </p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
